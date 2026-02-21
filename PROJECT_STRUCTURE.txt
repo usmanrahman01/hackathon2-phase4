@@ -1,0 +1,39 @@
+todo_phase4/  (Clean Vercel-Ready & Local Setup)
+│
+├── README.md                 # Main project documentation
+├── README_VERCEL.md          # Vercel deployment overview
+├── VERCEL_DEPLOYMENT.md      # Detailed deployment guide
+├── VERCEL_QUICK_START.md     # Quick checklist
+│
+├── backend/                  # FastAPI backend
+│   ├── .env                  # Local environment variables (do not commit)
+│   ├── .env.example          # Template for environment variables
+│   ├── requirements.txt      # Python dependencies
+│   ├── vercel.json           # Vercel config
+│   ├── src/                  # Source code
+│   │   ├── main.py           # FastAPI entry point
+│   │   ├── connection.py     # OpenAI integration
+│   │   ├── agent_connector.py# Agent utilities
+│   │   └── chat.py           # Chat functionality
+│   └── venv/                 # Local Python virtual environment
+│
+├── frontend/                 # Next.js frontend
+│   ├── package.json          # Node dependencies
+│   ├── vercel.json           # Vercel config
+│   ├── tsconfig.json         # TypeScript config
+│   ├── tailwind.config.js    # Tailwind CSS config
+│   ├── app/                  # Next.js App Router pages
+│   │   ├── page.tsx          # Home page
+│   │   ├── layout.tsx        # App layout
+│   │   └── globals.css       # Global styles
+│   ├── components/           # React components
+│   │   ├── TodoList.tsx
+│   │   └── ChatInterface.tsx
+│   └── lib/                  # Utility functions
+│       └── api.ts            # API client
+│
+├── .claude/                  # Claude Code AI configuration
+├── .specify/                 # Spec-driven development templates
+├── history/                  # Development history & ADRs
+├── specs/                    # Feature specifications
+└── kubernetes/               # Kubernetes configs (optional, future use)
